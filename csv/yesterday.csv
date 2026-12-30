@@ -1,0 +1,6 @@
+item_id,title,description,url,brand,seller_name,image_url,availability,price,target_countries
+LAMP-01,Desk lamp,Example desk lamp for demonstration only.,https://example.com/products/LAMP-01,Example Home,Example Home Store,https://example.com/images/LAMP-01.jpg,in_stock,29.95 USD,"[""US""]"
+MUG-02,Ceramic mug,Example ceramic mug for demonstration only.,https://example.com/products/MUG-02,Example Home,Example Home Store,https://example.com/images/MUG-02.jpg,in_stock,12.00 USD,"[""US""]"
+HOOK-03,Wall hook,Example wall hook for demonstration only.,https://example.com/products/HOOK-03,Example Home,Example Home Store,https://example.com/images/HOOK-03.jpg,in_stock,8.00 USD,"[""US""]"
+TRAY-04,Desk tray,Example desk tray for demonstration only.,https://example.com/products/TRAY-04,Example Home,Example Home Store,https://example.com/images/TRAY-04.jpg,in_stock,24.00 USD,"[""US""]"
+POT-05,Plant pot,Example plant pot for demonstration only.,https://example.com/products/POT-05,Example Home,Example Home Store,https://example.com/images/POT-05.jpg,in_stock,19.00 USD,"[""US""]"
