@@ -1,0 +1,35 @@
+{
+  "product": "ABDH Catalog Release Check",
+  "version": "1.0.0",
+  "ruleset": "openai-discovery-us-2026-12-27-core",
+  "source": "https://developers.openai.com/commerce/specs/file-upload/products?fields=required&version=currently-stable&view=table",
+  "status": "PASS",
+  "scope": "Core US/USD discovery fields and optional selected checks; independent preflight, not upload acceptance or eligibility.",
+  "input": {
+    "format": "csv",
+    "rows": 5,
+    "baselineFormat": null,
+    "baselineRows": null
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "rowsWithSchemaErrors": 0,
+    "rowsWithSchemaWarnings": 0,
+    "rowsWithoutSchemaErrors": 5,
+    "byCode": {},
+    "omittedFindings": 0
+  },
+  "thresholds": {
+    "removalPct": 10,
+    "priceChangePct": 30
+  },
+  "findings": [],
+  "delta": null,
+  "limitations": [
+    "No product or image URL requests; reachability and factual accuracy unverified.",
+    "US/USD core discovery profile only. Ads, checkout, account verification, policy, ranking, optional rules not fully covered.",
+    "Baseline comparison checks supplied snapshots; no monitoring or automatic publication.",
+    "Output finding and change lists are capped; totals include omitted items. BLOCK is this tool’s release policy, not an official rejection."
+  ]
+}
