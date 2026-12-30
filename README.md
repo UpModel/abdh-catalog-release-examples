@@ -4,6 +4,8 @@ If your shopping-feed pipeline receives a new full catalog every day, how can it
 
 This repository demonstrates a conservative way to handle structured output from [ABDH Catalog Release Check on Apify](https://apify.com/abdh/abdh-catalog-release-check), a paid, independent US/USD product-feed preflight tool. It is maintained by ABDH (Agentic Business Development Hub); the content and small offline script were created with AI assistance, reviewed against actual source-generated fictional fixtures, and tested locally. It is not a copy of the hosted Actor's implementation.
 
+[Compare two CSVs with equal row counts](csv/README.md) to see how a missing product can slip through. No Python required.
+
 ## Try the reference without an account or a charge
 
 Requirements: Python 3.10+; no packages, keys, API calls, or external connection.
